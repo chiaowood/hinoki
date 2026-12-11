@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>雲林口湖 老屋舊檜木出清專區｜台灣舊檜木料</title>
+    <title>雲林口湖 老屋舊檜木出清專區 | 台灣舊檜木料</title>
     <!-- 載入 Tailwind CSS -->
     <script src="https://cdn.tailwindcss.com"></script>
     <!-- 載入 Noto Sans TC 與 Inter 字體 -->
@@ -36,12 +36,10 @@
             background-color: #FAF7F2;
             color: #4A3525;
         }
-        /* 背景細微點狀紋理 */
         .paper-pattern {
             background-image: radial-gradient(rgba(74, 53, 37, 0.06) 1px, transparent 1px);
             background-size: 20px 20px;
         }
-        /* 復古木紋質感占位視覺框 */
         .wood-grain-placeholder {
             background-color: #EAE0D2;
             background-image:
@@ -66,11 +64,11 @@
         <span id="toastMessage" class="text-sm font-medium tracking-wide">已複製到剪貼簿</span>
     </div>
 
-    <!-- 1. 頂部導覽列 -->
+    <!-- 頂部導覽列 -->
     <header class="sticky top-0 z-40 bg-paper/95 backdrop-blur-md border-b border-hinoki/10 shadow-sm">
         <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="flex items-center justify-between h-16 sm:h-20">
-                <!-- 網站標題 -->
+                <!-- 品牌標題 -->
                 <a href="#" class="flex items-center gap-2.5 group">
                     <div class="w-9 h-9 rounded-lg bg-hinoki text-paper flex items-center justify-center shadow-sm group-hover:bg-hinokiLight transition-colors">
                         <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
@@ -78,27 +76,25 @@
                         </svg>
                     </div>
                     <div>
-                        <span class="block text-base sm:text-lg font-bold tracking-tight text-hinoki">雲林口湖 老屋舊檜木出清專區</span>
-                        <span class="hidden sm:block text-xs text-hinoki/65">自家老屋拆除・合法舊料現場自取</span>
+                        <span class="block text-base sm:text-lg font-bold tracking-tight text-hinoki">雲林口湖 舊檜木出清</span>
+                        <span class="hidden sm:block text-xs text-hinoki/65">台灣舊檜木料・現場看貨自取</span>
                     </div>
                 </a>
 
-                <!-- 導覽連結（桌面版） -->
+                <!-- 快速錨點（桌面版） -->
                 <nav class="hidden md:flex items-center gap-7 text-sm font-medium text-hinoki/80">
                     <a href="#catalog" class="hover:text-hinoki transition-colors py-2">木料品項</a>
-                    <a href="#meeting" class="hover:text-hinoki transition-colors py-2">集合地點與須知</a>
-                    <a href="#contact" class="hover:text-hinoki transition-colors py-2">聯絡賣家</a>
+                    <a href="#meeting" class="hover:text-hinoki transition-colors py-2">集合地點</a>
                     <a href="#booking" class="hover:text-hinoki transition-colors py-2">預約看貨</a>
                 </nav>
 
-                <!-- 右上角詢問清單快速跳轉 -->
+                <!-- 致電王先生按鈕 -->
                 <div class="flex items-center gap-2">
-                    <a href="#booking" class="inline-flex items-center gap-2 bg-vintageGreen hover:bg-vintageGreenDark text-white px-3.5 py-2 rounded-xl text-sm font-medium shadow-sm transition-all active:scale-95">
-                        <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-                            <path stroke-linecap="round" stroke-linejoin="round" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2"></path>
+                    <a href="tel:0912661043" class="inline-flex items-center gap-2 bg-hinoki hover:bg-hinokiDark text-paper px-4 py-2.5 rounded-xl text-sm font-medium shadow-sm transition-all active:scale-95">
+                        <svg class="w-4 h-4 text-vintageGreenLight" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"></path>
                         </svg>
-                        <span class="hidden sm:inline">已選品項</span>
-                        <span id="navSelectedCount" class="inline-flex items-center justify-center min-w-[20px] h-5 px-1.5 text-xs font-bold bg-paper text-hinoki rounded-full">0</span>
+                        <span>致電王先生</span>
                     </a>
                 </div>
             </div>
@@ -106,18 +102,17 @@
     </header>
 
     <main>
-        <!-- 1. 主視覺區 (Hero) -->
+        <!-- 主視覺區 (Hero) -->
         <section class="relative overflow-hidden paper-pattern border-b border-hinoki/10">
             <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-14 sm:py-20 lg:py-24">
                 <div class="max-w-3xl">
-                    <!-- 醒目標籤 -->
                     <div class="flex flex-wrap gap-2 mb-6">
                         <span class="inline-flex items-center gap-1.5 bg-vintageGreenLight text-vintageGreenDark border border-vintageGreen/25 px-3 py-1 rounded-full text-xs sm:text-sm font-medium">
                             <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
                                 <path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"></path>
                                 <path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path>
                             </svg>
-                            雲林口湖面交自取
+                            雲林口湖現場看貨
                         </span>
                         <span class="inline-flex items-center gap-1.5 bg-hinoki/10 text-hinoki border border-hinoki/15 px-3 py-1 rounded-full text-xs sm:text-sm font-medium">
                             <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
@@ -129,25 +124,24 @@
                             <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
                                 <path stroke-linecap="round" stroke-linejoin="round" d="M9 20l-5.447-2.724A1 1 0 013 16.382V5.618a1 1 0 011.447-.894L9 7m0 13l6-3m-6 3V7m6 10l4.553 2.276A1 1 0 0021 18.382V7.618a1 1 0 00-.553-.894L15 4m0 13V4m0 0L9 7"></path>
                             </svg>
-                            現場帶路看貨
+                            聖安宮集合帶路
                         </span>
                     </div>
 
                     <h1 class="text-3xl sm:text-4xl lg:text-5xl font-bold text-hinoki leading-tight tracking-tight mb-5">
-                        自家老屋拆除・台灣舊檜木料出清
+                        雲林口湖・台灣舊檜木料出清
                     </h1>
 
                     <p class="text-base sm:text-lg text-hinoki/80 leading-relaxed mb-8">
-                        存放於遮雨棚下，保有早期油漆、榫接結構與釘痕，來源正當合法，歡迎木工創作者、老屋裝潢與舊料收購商預約現場看貨。
+                        存放於遮雨棚下，保有早期油漆、榫接結構與釘痕。提供現場看貨、整批出清優先，預約後請先於雲林下口湖聖安宮集合，由我們開車帶路前往現場面交。
                     </p>
 
-                    <!-- 快速按鈕 -->
                     <div class="flex flex-col sm:flex-row flex-wrap gap-3">
                         <a href="#catalog" class="inline-flex items-center justify-center gap-2 bg-hinoki hover:bg-hinokiDark text-paper px-6 py-3.5 rounded-xl text-base font-medium shadow-md transition-all active:scale-95">
                             <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
                                 <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 10h16M4 14h16M4 18h16"></path>
                             </svg>
-                            <span>查看木料品項</span>
+                            <span>瀏覽木料品項</span>
                         </a>
                         <a href="#booking" class="inline-flex items-center justify-center gap-2 bg-vintageGreen hover:bg-vintageGreenDark text-white px-6 py-3.5 rounded-xl text-base font-medium shadow-sm transition-all active:scale-95">
                             <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
@@ -155,146 +149,127 @@
                             </svg>
                             <span>預約看貨</span>
                         </a>
-                        <a href="tel:0912661043" class="inline-flex items-center justify-center gap-2 bg-paper hover:bg-paperDark text-hinoki border-2 border-hinoki/25 px-6 py-3.5 rounded-xl text-base font-medium transition-all active:scale-95">
-                            <svg class="w-5 h-5 text-vintageGreen" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-                                <path stroke-linecap="round" stroke-linejoin="round" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"></path>
-                            </svg>
-                            <span>直接致電王先生</span>
-                        </a>
                     </div>
                 </div>
             </div>
         </section>
 
-        <!-- 2. 木料品項展示區 -->
+        <!-- 木料品項展示區 -->
         <section id="catalog" class="py-14 sm:py-20">
             <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-                <div class="max-w-3xl mb-10">
-                    <h2 class="text-2xl sm:text-3xl font-bold text-hinoki mb-2">木料出清品項</h2>
-                    <p class="text-sm sm:text-base text-hinoki/75">點擊下方品項的「加入詢問清單」，系統會自動同步至底部的預約看貨表單，方便您一次告知王先生想看的木料。</p>
+                <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-10">
+                    <div class="max-w-2xl">
+                        <h2 class="text-2xl sm:text-3xl font-bold text-hinoki mb-2">木料出清品項</h2>
+                        <p class="text-sm sm:text-base text-hinoki/75">勾選下方有興趣的品項，系統將自動帶入底部的「預約看貨清單」，方便您一次預約。</p>
+                    </div>
+                    <a href="#booking" class="inline-flex items-center gap-2 self-start sm:self-auto bg-vintageGreenLight text-vintageGreenDark border border-vintageGreen/30 px-4 py-2 rounded-xl text-sm font-medium hover:bg-vintageGreen hover:text-white transition-colors">
+                        <span>已勾選品項：</span>
+                        <span id="selectedCountBadge" class="font-bold">0</span>
+                        <span>項</span>
+                    </a>
                 </div>
 
                 <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
-                    <!-- 品項一 -->
+                    <!-- 卡片 1：完整復古舊木窗框 -->
                     <article class="bg-paper rounded-2xl border border-hinoki/15 shadow-sm overflow-hidden flex flex-col hover:shadow-md transition-shadow">
-                        <!-- 【替換真實圖片位置】將下方 div 替換為 <img src="images/bundle.jpg" alt="整批魚塭老檜木打包出清" class="w-full h-full object-cover"> -->
+                        <!-- 【替換真實圖片位置】將下方 div 替換為 <img src="window.jpg" alt="完整復古舊木窗框" class="w-full h-full object-cover"> -->
                         <div class="relative aspect-[16/10] w-full wood-grain-placeholder border-b border-hinoki/10 flex flex-col items-center justify-center p-6 text-center">
-                            <span class="absolute top-3.5 left-3.5 bg-vintageGreen text-white text-xs font-semibold px-3 py-1 rounded-lg shadow-xs">整批優先・最優惠</span>
-                            <svg class="w-12 h-12 text-hinoki/35 mb-2" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24">
-                                <path stroke-linecap="round" stroke-linejoin="round" d="M20 7l-8-4-8 4m16 0l-8 4m8-4v10l-8 4m0-10L4 7m8 4v10M4 7v10l8 4"></path>
-                            </svg>
-                            <span class="text-sm font-semibold text-hinoki/70">品項一：整批魚塭老檜木實拍區</span>
-                            <span class="text-xs text-hinoki/50 mt-1">現場現況・遮雨棚下存放</span>
-                        </div>
-                        <div class="p-6 flex-1 flex flex-col">
-                            <h3 class="text-xl font-bold text-hinoki mb-2">整批魚塭老檜木打包出清</h3>
-                            <p class="text-sm text-hinoki/80 leading-relaxed mb-6 flex-1">
-                                包含完整窗框、角材、板材與短料，整批帶走價格最優惠，需自備貨車。適合舊料收購商、裝潢業者或木工工作室一次全收。
-                            </p>
-                            <div class="pt-4 border-t border-hinoki/10 flex items-center justify-between gap-3">
-                                <div>
-                                    <div class="text-xs text-hinoki/55">出清方式</div>
-                                    <div class="text-base font-bold text-hinoki">整批誠可議</div>
-                                </div>
-                                <button type="button" data-item-name="整批魚塭老檜木打包出清" onclick="toggleInquiryItem(this)" class="inquiry-toggle-btn inline-flex items-center gap-1.5 bg-hinoki hover:bg-hinokiDark text-paper px-4 py-2.5 rounded-xl text-sm font-medium transition-all active:scale-95">
-                                    <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-                                        <path stroke-linecap="round" stroke-linejoin="round" d="M12 4v16m8-8H4"></path>
-                                    </svg>
-                                    <span>加入詢問清單</span>
-                                </button>
-                            </div>
-                        </div>
-                    </article>
-
-                    <!-- 品項二 -->
-                    <article class="bg-paper rounded-2xl border border-hinoki/15 shadow-sm overflow-hidden flex flex-col hover:shadow-md transition-shadow">
-                        <!-- 【替換真實圖片位置】將下方 div 替換為 <img src="images/windows.jpg" alt="復古淺綠老屋木窗框" class="w-full h-full object-cover"> -->
-                        <div class="relative aspect-[16/10] w-full wood-grain-placeholder border-b border-hinoki/10 flex flex-col items-center justify-center p-6 text-center">
-                            <span class="absolute top-3.5 left-3.5 bg-hinoki text-paper text-xs font-semibold px-3 py-1 rounded-lg shadow-xs">結構完整・復古老件</span>
+                            <span class="absolute top-3.5 left-3.5 bg-hinoki text-paper text-xs font-semibold px-3 py-1 rounded-lg">復古老件</span>
                             <svg class="w-12 h-12 text-hinoki/35 mb-2" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24">
                                 <path stroke-linecap="round" stroke-linejoin="round" d="M4 5a1 1 0 011-1h14a1 1 0 011 1v14a1 1 0 01-1 1H5a1 1 0 01-1-1V5zm8-1v16M4 12h16"></path>
                             </svg>
-                            <span class="text-sm font-semibold text-hinoki/70">品項二：復古淺綠老屋木窗框實拍區</span>
+                            <span class="text-sm font-semibold text-hinoki/70">完整復古舊木窗框 實拍預留區</span>
                             <span class="text-xs text-hinoki/50 mt-1">保留早期淺綠漆面與傳統窗格</span>
                         </div>
                         <div class="p-6 flex-1 flex flex-col">
-                            <h3 class="text-xl font-bold text-hinoki mb-2">復古淺綠老屋木窗框</h3>
+                            <h3 class="text-xl font-bold text-hinoki mb-2">1. 完整復古舊木窗框</h3>
                             <p class="text-sm text-hinoki/80 leading-relaxed mb-6 flex-1">
-                                數片結構完整，保留早期復古淺綠油漆與榫接結構，非常適合老屋翻修、咖啡廳或民宿復古空間裝潢再利用。
+                                數片結構完整，保留早期復古淺綠油漆與榫接結構，適合老屋翻修、咖啡廳或民宿空間裝潢再利用。
                             </p>
                             <div class="pt-4 border-t border-hinoki/10 flex items-center justify-between gap-3">
-                                <div>
-                                    <div class="text-xs text-hinoki/55">出清方式</div>
-                                    <div class="text-base font-bold text-hinoki">現場看貨議價</div>
-                                </div>
-                                <button type="button" data-item-name="復古淺綠老屋木窗框" onclick="toggleInquiryItem(this)" class="inquiry-toggle-btn inline-flex items-center gap-1.5 bg-hinoki hover:bg-hinokiDark text-paper px-4 py-2.5 rounded-xl text-sm font-medium transition-all active:scale-95">
-                                    <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-                                        <path stroke-linecap="round" stroke-linejoin="round" d="M12 4v16m8-8H4"></path>
-                                    </svg>
-                                    <span>加入詢問清單</span>
-                                </button>
+                                <span class="text-sm font-bold text-hinoki">現場看貨議價</span>
+                                <label class="inline-flex items-center gap-2.5 cursor-pointer select-none bg-paperDark/70 hover:bg-vintageGreenLight px-4 py-2.5 rounded-xl border border-hinoki/15 transition-colors">
+                                    <input type="checkbox" class="item-checkbox w-4 h-4 accent-vintageGreen rounded cursor-pointer" value="完整復古舊木窗框">
+                                    <span class="text-sm font-medium text-hinoki">加入預約看貨清單</span>
+                                </label>
                             </div>
                         </div>
                     </article>
 
-                    <!-- 品項三 -->
+                    <!-- 卡片 2：台灣檜木角材與厚料 -->
                     <article class="bg-paper rounded-2xl border border-hinoki/15 shadow-sm overflow-hidden flex flex-col hover:shadow-md transition-shadow">
-                        <!-- 【替換真實圖片位置】將下方 div 替換為 <img src="images/lumber.jpg" alt="老屋拆除檜木角材與板材" class="w-full h-full object-cover"> -->
+                        <!-- 【替換真實圖片位置】將下方 div 替換為 <img src="lumber.jpg" alt="台灣檜木角材與厚料" class="w-full h-full object-cover"> -->
                         <div class="relative aspect-[16/10] w-full wood-grain-placeholder border-b border-hinoki/10 flex flex-col items-center justify-center p-6 text-center">
-                            <span class="absolute top-3.5 left-3.5 bg-hinokiLight text-paper text-xs font-semibold px-3 py-1 rounded-lg shadow-xs">厚實老料・木工首選</span>
+                            <span class="absolute top-3.5 left-3.5 bg-hinokiLight text-paper text-xs font-semibold px-3 py-1 rounded-lg">木工首選</span>
                             <svg class="w-12 h-12 text-hinoki/35 mb-2" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24">
                                 <path stroke-linecap="round" stroke-linejoin="round" d="M4 7h16M4 12h16M4 17h16"></path>
                             </svg>
-                            <span class="text-sm font-semibold text-hinoki/70">品項三：檜木角材與板材實拍區</span>
-                            <span class="text-xs text-hinoki/50 mt-1">帶正常釘孔與榫眼・木質扎實</span>
+                            <span class="text-sm font-semibold text-hinoki/70">台灣檜木角材與厚料 實拍預留區</span>
+                            <span class="text-xs text-hinoki/50 mt-1">木質扎實・保有自然檜木香氣</span>
                         </div>
                         <div class="p-6 flex-1 flex flex-col">
-                            <h3 class="text-xl font-bold text-hinoki mb-2">老屋拆除檜木角材與板材</h3>
+                            <h3 class="text-xl font-bold text-hinoki mb-2">2. 台灣檜木角材與厚料</h3>
                             <p class="text-sm text-hinoki/80 leading-relaxed mb-6 flex-1">
-                                厚實老料，保有自然檜木香氣與歲月痕跡，適合木工師傅重新刨光再利用，製作實木家具、桌板或工藝品。
+                                厚實舊料，帶有正常釘孔與榫眼痕跡，適合木工師傅重新刨光再利用，製作實木家具、桌板或工藝作品。
                             </p>
                             <div class="pt-4 border-t border-hinoki/10 flex items-center justify-between gap-3">
-                                <div>
-                                    <div class="text-xs text-hinoki/55">出清方式</div>
-                                    <div class="text-base font-bold text-hinoki">依現場數量議價</div>
-                                </div>
-                                <button type="button" data-item-name="老屋拆除檜木角材與板材" onclick="toggleInquiryItem(this)" class="inquiry-toggle-btn inline-flex items-center gap-1.5 bg-hinoki hover:bg-hinokiDark text-paper px-4 py-2.5 rounded-xl text-sm font-medium transition-all active:scale-95">
-                                    <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-                                        <path stroke-linecap="round" stroke-linejoin="round" d="M12 4v16m8-8H4"></path>
-                                    </svg>
-                                    <span>加入詢問清單</span>
-                                </button>
+                                <span class="text-sm font-bold text-hinoki">依現場數量議價</span>
+                                <label class="inline-flex items-center gap-2.5 cursor-pointer select-none bg-paperDark/70 hover:bg-vintageGreenLight px-4 py-2.5 rounded-xl border border-hinoki/15 transition-colors">
+                                    <input type="checkbox" class="item-checkbox w-4 h-4 accent-vintageGreen rounded cursor-pointer" value="台灣檜木角材與厚料">
+                                    <span class="text-sm font-medium text-hinoki">加入預約看貨清單</span>
+                                </label>
                             </div>
                         </div>
                     </article>
 
-                    <!-- 品項四 -->
+                    <!-- 卡片 3：零碎短料與薄板 -->
                     <article class="bg-paper rounded-2xl border border-hinoki/15 shadow-sm overflow-hidden flex flex-col hover:shadow-md transition-shadow">
-                        <!-- 【替換真實圖片位置】將下方 div 替換為 <img src="images/scraps.jpg" alt="零碎短料與薄板" class="w-full h-full object-cover"> -->
+                        <!-- 【替換真實圖片位置】將下方 div 替換為 <img src="scraps.jpg" alt="零碎短料與薄板" class="w-full h-full object-cover"> -->
                         <div class="relative aspect-[16/10] w-full wood-grain-placeholder border-b border-hinoki/10 flex flex-col items-center justify-center p-6 text-center">
-                            <span class="absolute top-3.5 left-3.5 bg-vintageGreenLight text-vintageGreenDark border border-vintageGreen/30 text-xs font-semibold px-3 py-1 rounded-lg shadow-xs">文創小物・可搭整批</span>
+                            <span class="absolute top-3.5 left-3.5 bg-vintageGreenLight text-vintageGreenDark border border-vintageGreen/30 text-xs font-semibold px-3 py-1 rounded-lg">手作練習</span>
                             <svg class="w-12 h-12 text-hinoki/35 mb-2" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24">
                                 <path stroke-linecap="round" stroke-linejoin="round" d="M19 11H5m14 0a2 2 0 012 2v6a2 2 0 01-2 2H5a2 2 0 01-2-2v-6a2 2 0 012-2m14 0V9a2 2 0 00-2-2M5 11V9a2 2 0 012-2m0 0V5a2 2 0 012-2h6a2 2 0 012 2v2M7 7h10"></path>
                             </svg>
-                            <span class="text-sm font-semibold text-hinoki/70">品項四：零碎短料與薄板實拍區</span>
-                            <span class="text-xs text-hinoki/50 mt-1">適合手作練習與拼板創作</span>
+                            <span class="text-sm font-semibold text-hinoki/70">零碎短料與薄板 實拍預留區</span>
+                            <span class="text-xs text-hinoki/50 mt-1">適合小型文創與拼板創作</span>
                         </div>
                         <div class="p-6 flex-1 flex flex-col">
-                            <h3 class="text-xl font-bold text-hinoki mb-2">零碎短料與薄板</h3>
+                            <h3 class="text-xl font-bold text-hinoki mb-2">3. 零碎短料與薄板</h3>
                             <p class="text-sm text-hinoki/80 leading-relaxed mb-6 flex-1">
                                 適合小型木作練習、文創小物、拼板創作，或搭配整批出清一併帶走。
                             </p>
                             <div class="pt-4 border-t border-hinoki/10 flex items-center justify-between gap-3">
-                                <div>
-                                    <div class="text-xs text-hinoki/55">出清方式</div>
-                                    <div class="text-base font-bold text-hinoki">整批附贈／低價出清</div>
-                                </div>
-                                <button type="button" data-item-name="零碎短料與薄板" onclick="toggleInquiryItem(this)" class="inquiry-toggle-btn inline-flex items-center gap-1.5 bg-hinoki hover:bg-hinokiDark text-paper px-4 py-2.5 rounded-xl text-sm font-medium transition-all active:scale-95">
-                                    <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-                                        <path stroke-linecap="round" stroke-linejoin="round" d="M12 4v16m8-8H4"></path>
-                                    </svg>
-                                    <span>加入詢問清單</span>
-                                </button>
+                                <span class="text-sm font-bold text-hinoki">整批附贈／低價出清</span>
+                                <label class="inline-flex items-center gap-2.5 cursor-pointer select-none bg-paperDark/70 hover:bg-vintageGreenLight px-4 py-2.5 rounded-xl border border-hinoki/15 transition-colors">
+                                    <input type="checkbox" class="item-checkbox w-4 h-4 accent-vintageGreen rounded cursor-pointer" value="零碎短料與薄板">
+                                    <span class="text-sm font-medium text-hinoki">加入預約看貨清單</span>
+                                </label>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- 卡片 4：整批打包出清方案 -->
+                    <article class="bg-paper rounded-2xl border-2 border-vintageGreen/40 shadow-sm overflow-hidden flex flex-col hover:shadow-md transition-shadow">
+                        <!-- 【替換真實圖片位置】將下方 div 替換為 <img src="bundle.jpg" alt="整批打包出清方案" class="w-full h-full object-cover"> -->
+                        <div class="relative aspect-[16/10] w-full wood-grain-placeholder border-b border-hinoki/10 flex flex-col items-center justify-center p-6 text-center">
+                            <span class="absolute top-3.5 left-3.5 bg-vintageGreen text-white text-xs font-semibold px-3 py-1 rounded-lg">整批優先・最優惠</span>
+                            <svg class="w-12 h-12 text-hinoki/35 mb-2" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M20 7l-8-4-8 4m16 0l-8 4m8-4v10l-8 4m0-10L4 7m8 4v10M4 7v10l8 4"></path>
+                            </svg>
+                            <span class="text-sm font-semibold text-hinoki/70">整批打包出清方案 實拍預留區</span>
+                            <span class="text-xs text-hinoki/50 mt-1">包含現場全部窗框、角材與板材</span>
+                        </div>
+                        <div class="p-6 flex-1 flex flex-col">
+                            <h3 class="text-xl font-bold text-hinoki mb-2">4. 整批打包出清方案</h3>
+                            <p class="text-sm text-hinoki/80 leading-relaxed mb-6 flex-1">
+                                包含上述所有窗框、角材、板材與短料，整批一次帶走價格最優惠，需自備貨車，歡迎收購商與木工坊洽談。
+                            </p>
+                            <div class="pt-4 border-t border-hinoki/10 flex items-center justify-between gap-3">
+                                <span class="text-sm font-bold text-vintageGreenDark">整批誠可議</span>
+                                <label class="inline-flex items-center gap-2.5 cursor-pointer select-none bg-vintageGreenLight/70 hover:bg-vintageGreenLight px-4 py-2.5 rounded-xl border border-vintageGreen/30 transition-colors">
+                                    <input type="checkbox" class="item-checkbox w-4 h-4 accent-vintageGreen rounded cursor-pointer" value="整批打包出清方案">
+                                    <span class="text-sm font-medium text-hinoki">加入預約看貨清單</span>
+                                </label>
                             </div>
                         </div>
                     </article>
@@ -302,12 +277,12 @@
             </div>
         </section>
 
-        <!-- 3. 集合碰面地點與交易須知區 -->
+        <!-- 集合碰面地點與交易須知區 -->
         <section id="meeting" class="py-14 sm:py-20 bg-paperDark/60 border-y border-hinoki/10">
             <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
                 <div class="max-w-3xl mb-8">
                     <h2 class="text-2xl sm:text-3xl font-bold text-hinoki mb-2">集合碰面地點與交易須知</h2>
-                    <p class="text-sm sm:text-base text-hinoki/75">請先提前預約時間，於集合點碰面後由我們開車帶路前往魚塭現場。</p>
+                    <p class="text-sm sm:text-base text-hinoki/75">請先提前預約時間，於集合點碰面後由我們開車帶路前往現場。</p>
                 </div>
 
                 <!-- 集合地點卡片 -->
@@ -324,7 +299,7 @@
                             <h3 class="text-xl sm:text-2xl font-bold text-hinoki">雲林下口湖聖安宮（天上聖母）</h3>
                             <p class="text-sm sm:text-base font-medium text-hinoki/90">地址：653雲林縣口湖鄉口湖村聖安路106號</p>
                             <p class="text-sm text-hinoki/80 leading-relaxed max-w-2xl">
-                                因木料存放於魚塭旁，為方便指引路線，請先於下口湖聖安宮廟前集合碰面，再由賣家開車帶領前往現場看貨與面交。
+                                帶路流程：請買家先導航至「雲林下口湖聖安宮」集合碰面，再由賣家開車帶領前往現場看貨與裝載。
                             </p>
                         </div>
 
@@ -339,87 +314,58 @@
                                 <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
                                     <path stroke-linecap="round" stroke-linejoin="round" d="M8 5H6a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2v-1M8 5a2 2 0 002 2h2a2 2 0 002-2M8 5a2 2 0 012-2h2a2 2 0 012 2"></path>
                                 </svg>
-                                <span>複製集合地址</span>
+                                <span>一鍵複製地址</span>
                             </button>
                         </div>
                     </div>
                 </div>
 
-                <!-- 交易與安全須知 -->
-                <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
-                    <div class="bg-paper p-6 rounded-2xl border border-hinoki/10 shadow-sm">
-                        <div class="flex items-center gap-3 mb-4">
-                            <div class="w-9 h-9 rounded-lg bg-hinoki/10 text-hinoki flex items-center justify-center">
-                                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-                                    <path stroke-linecap="round" stroke-linejoin="round" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"></path>
-                                </svg>
-                            </div>
-                            <h3 class="text-lg font-bold text-hinoki">交易方式說明</h3>
+                <!-- 交易須知卡片 -->
+                <div class="bg-paper p-6 sm:p-8 rounded-2xl border border-hinoki/10 shadow-sm">
+                    <div class="flex items-center gap-3 mb-5">
+                        <div class="w-9 h-9 rounded-lg bg-hinoki/10 text-hinoki flex items-center justify-center">
+                            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                            </svg>
                         </div>
-                        <ul class="space-y-3 text-sm text-hinoki/85 leading-relaxed">
-                            <li class="flex items-start gap-2.5">
-                                <span class="w-1.5 h-1.5 rounded-full bg-vintageGreen mt-2 shrink-0"></span>
-                                <span><strong>限現場看貨自取：</strong>木料體積大且重量重，請自備貨車或發財車自行搬運載回。</span>
-                            </li>
-                            <li class="flex items-start gap-2.5">
-                                <span class="w-1.5 h-1.5 rounded-full bg-vintageGreen mt-2 shrink-0"></span>
-                                <span><strong>現況交貨：</strong>皆為老屋拆除舊料，保有早期油漆、釘孔與榫眼，請現場確認滿意後購買。</span>
-                            </li>
-                            <li class="flex items-start gap-2.5">
-                                <span class="w-1.5 h-1.5 rounded-full bg-vintageGreen mt-2 shrink-0"></span>
-                                <span><strong>確認收款後裝車：</strong>支援現場現金或轉帳，確認收款完成後再進行裝車作業。</span>
-                            </li>
-                        </ul>
+                        <h3 class="text-lg font-bold text-hinoki">交易與現場安全須知</h3>
                     </div>
-
-                    <div class="bg-paper p-6 rounded-2xl border border-hinoki/10 shadow-sm">
-                        <div class="flex items-center gap-3 mb-4">
-                            <div class="w-9 h-9 rounded-lg bg-vintageGreenLight text-vintageGreenDark flex items-center justify-center">
-                                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-                                    <path stroke-linecap="round" stroke-linejoin="round" d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16c-.77 1.333.192 3 1.732 3z"></path>
-                                </svg>
-                            </div>
-                            <h3 class="text-lg font-bold text-hinoki">現場搬運安全提醒</h3>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 text-sm text-hinoki/85 leading-relaxed">
+                        <div class="flex items-start gap-2.5 bg-paperDark/40 p-4 rounded-xl">
+                            <span class="w-2 h-2 rounded-full bg-vintageGreen mt-1.5 shrink-0"></span>
+                            <span><strong>現場看貨自取：</strong>木料體積大且有重量，請自備貨車或發財車自行搬運載回。</span>
                         </div>
-                        <ul class="space-y-3 text-sm text-hinoki/85 leading-relaxed">
-                            <li class="flex items-start gap-2.5">
-                                <span class="w-1.5 h-1.5 rounded-full bg-hinoki mt-2 shrink-0"></span>
-                                <span><strong>請配戴防護裝備：</strong>老屋舊料含有生鏽鐵釘與木刺，看貨及搬運時請務必自備工作手套與厚底包鞋，注意安全。</span>
-                            </li>
-                            <li class="flex items-start gap-2.5">
-                                <span class="w-1.5 h-1.5 rounded-full bg-hinoki mt-2 shrink-0"></span>
-                                <span><strong>白天預約看貨：</strong>魚塭周邊傍晚較暗，建議預約白天時段（上午或下午）看貨與裝車。</span>
-                            </li>
-                            <li class="flex items-start gap-2.5">
-                                <span class="w-1.5 h-1.5 rounded-full bg-hinoki mt-2 shrink-0"></span>
-                                <span><strong>魚塭旁好停車：</strong>由聖安宮帶路抵達後，現場空地可供貨車停放與上下貨。</span>
-                            </li>
-                        </ul>
+                        <div class="flex items-start gap-2.5 bg-paperDark/40 p-4 rounded-xl">
+                            <span class="w-2 h-2 rounded-full bg-vintageGreen mt-1.5 shrink-0"></span>
+                            <span><strong>自備手套注意鐵釘：</strong>舊料含有生鏽鐵釘與木刺，看貨及搬運時請務必配戴工作手套與厚底鞋。</span>
+                        </div>
+                        <div class="flex items-start gap-2.5 bg-paperDark/40 p-4 rounded-xl">
+                            <span class="w-2 h-2 rounded-full bg-vintageGreen mt-1.5 shrink-0"></span>
+                            <span><strong>現況交貨：</strong>皆為早期舊木料，保有原有油漆、釘孔與榫接痕跡，現場確認滿意再購買。</span>
+                        </div>
+                        <div class="flex items-start gap-2.5 bg-paperDark/40 p-4 rounded-xl">
+                            <span class="w-2 h-2 rounded-full bg-vintageGreen mt-1.5 shrink-0"></span>
+                            <span><strong>確認收款後裝車：</strong>支援現場現金或轉帳，確認收款完成後再進行裝車作業。</span>
+                        </div>
                     </div>
                 </div>
             </div>
         </section>
 
-        <!-- 4. 固定聯絡資訊區 & 5. 預約看貨表單與免後端傳送機制 -->
+        <!-- 預約看貨與聯絡表單（免後端機制） -->
         <section id="booking" class="py-14 sm:py-20">
             <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
                 <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
 
-                    <!-- 左側：預約看貨表單與即時預覽 -->
+                    <!-- 左側：預約看貨表單 -->
                     <div class="lg:col-span-7 bg-paper p-6 sm:p-8 rounded-2xl border border-hinoki/15 shadow-sm">
-                        <h2 class="text-2xl font-bold text-hinoki mb-2">填寫預約看貨單</h2>
-                        <p class="text-sm text-hinoki/75 mb-6">填寫以下資料後，下方會即時產生預約看貨單文字，您可直接點擊按鈕透過簡訊、LINE 或電話聯繫王先生。</p>
+                        <h2 class="text-2xl font-bold text-hinoki mb-2">預約看貨表單</h2>
+                        <p class="text-sm text-hinoki/75 mb-6">填寫以下資訊，系統會自動整合上方勾選的品項並即時產生預約訊息，點選下方按鈕即可直接傳送給王先生。</p>
 
                         <form id="bookingForm" class="space-y-4" onsubmit="return false;">
-                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
-                                <div>
-                                    <label for="buyerName" class="block text-sm font-medium text-hinoki mb-1.5">買家稱呼</label>
-                                    <input type="text" id="buyerName" placeholder="例如：林先生／陳師傅" class="w-full px-4 py-2.5 rounded-xl bg-paperDark/40 border border-hinoki/20 focus:border-vintageGreen focus:ring-2 focus:ring-vintageGreen/20 outline-none text-sm text-hinoki">
-                                </div>
-                                <div>
-                                    <label for="buyerPhone" class="block text-sm font-medium text-hinoki mb-1.5">聯絡電話</label>
-                                    <input type="tel" id="buyerPhone" placeholder="例如：09XX-XXX-XXX" class="w-full px-4 py-2.5 rounded-xl bg-paperDark/40 border border-hinoki/20 focus:border-vintageGreen focus:ring-2 focus:ring-vintageGreen/20 outline-none text-sm text-hinoki">
-                                </div>
+                            <div>
+                                <label for="buyerName" class="block text-sm font-medium text-hinoki mb-1.5">您的稱呼</label>
+                                <input type="text" id="buyerName" placeholder="例如：林先生／陳師傅" class="w-full px-4 py-2.5 rounded-xl bg-paperDark/40 border border-hinoki/20 focus:border-vintageGreen focus:ring-2 focus:ring-vintageGreen/20 outline-none text-sm text-hinoki">
                             </div>
 
                             <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
@@ -428,7 +374,7 @@
                                     <input type="date" id="visitDate" class="w-full px-4 py-2.5 rounded-xl bg-paperDark/40 border border-hinoki/20 focus:border-vintageGreen focus:ring-2 focus:ring-vintageGreen/20 outline-none text-sm text-hinoki">
                                 </div>
                                 <div>
-                                    <label for="visitPeriod" class="block text-sm font-medium text-hinoki mb-1.5">看貨時段</label>
+                                    <label for="visitPeriod" class="block text-sm font-medium text-hinoki mb-1.5">預計看貨時段</label>
                                     <select id="visitPeriod" class="w-full px-4 py-2.5 rounded-xl bg-paperDark/40 border border-hinoki/20 focus:border-vintageGreen focus:ring-2 focus:ring-vintageGreen/20 outline-none text-sm text-hinoki">
                                         <option value="上午（09:00 - 12:00）">上午（09:00 - 12:00）</option>
                                         <option value="下午（13:30 - 17:00）">下午（13:30 - 17:00）</option>
@@ -437,75 +383,54 @@
                             </div>
 
                             <div>
-                                <label for="vehicleType" class="block text-sm font-medium text-hinoki mb-1.5">預計交通工具</label>
-                                <select id="vehicleType" class="w-full px-4 py-2.5 rounded-xl bg-paperDark/40 border border-hinoki/20 focus:border-vintageGreen focus:ring-2 focus:ring-vintageGreen/20 outline-none text-sm text-hinoki">
-                                    <option value="小客車先看貨">小客車先看貨</option>
-                                    <option value="小發財車">小發財車</option>
-                                    <option value="大貨車">大貨車</option>
-                                </select>
-                            </div>
-
-                            <!-- 自動與上方卡片同步的興趣品項 -->
-                            <div>
-                                <label class="block text-sm font-medium text-hinoki mb-1.5">已勾選的興趣品項（自動與上方清單同步）</label>
+                                <label class="block text-sm font-medium text-hinoki mb-1.5">已勾選的預約看貨清單</label>
                                 <div id="selectedItemsDisplay" class="min-h-[44px] p-3 rounded-xl bg-paperDark/40 border border-hinoki/15 flex flex-wrap gap-2 items-center text-sm text-hinoki/60">
                                     尚未勾選特定品項（預設：現場看全部出清木料）
                                 </div>
                             </div>
 
                             <div>
-                                <label for="buyerNotes" class="block text-sm font-medium text-hinoki mb-1.5">備註說明</label>
-                                <textarea id="buyerNotes" rows="2" placeholder="例如：預計幾點抵達下口湖聖安宮，或其他想詢問的事項..." class="w-full px-4 py-2.5 rounded-xl bg-paperDark/40 border border-hinoki/20 focus:border-vintageGreen focus:ring-2 focus:ring-vintageGreen/20 outline-none text-sm text-hinoki"></textarea>
+                                <label for="buyerNotes" class="block text-sm font-medium text-hinoki mb-1.5">備註事項</label>
+                                <textarea id="buyerNotes" rows="2" placeholder="例如：預計開小發財車前往、幾點抵達聖安宮..." class="w-full px-4 py-2.5 rounded-xl bg-paperDark/40 border border-hinoki/20 focus:border-vintageGreen focus:ring-2 focus:ring-vintageGreen/20 outline-none text-sm text-hinoki"></textarea>
                             </div>
                         </form>
 
                         <!-- 即時預覽區 -->
                         <div class="mt-6 p-5 rounded-xl bg-vintageGreenLight/65 border border-vintageGreen/30">
                             <div class="flex items-center justify-between mb-2.5">
-                                <span class="text-sm font-bold text-vintageGreenDark">預約看貨單即時預覽</span>
-                                <span class="text-xs text-hinoki/60">將發送給：王啟州（0912-661-043）</span>
+                                <span class="text-sm font-bold text-vintageGreenDark">預約訊息即時預覽</span>
+                                <span class="text-xs text-hinoki/65">收件人：王啟州（0912-661-043）</span>
                             </div>
                             <pre id="livePreviewText" class="whitespace-pre-wrap font-sans text-sm text-hinoki bg-paper p-4 rounded-lg border border-hinoki/10 leading-relaxed mb-4"></pre>
 
-                            <!-- 四個立即可用的傳送按鈕 -->
-                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
-                                <!-- a. 一鍵傳送簡訊預約 -->
-                                <a id="smsSendBtn" href="sms:0912661043" class="inline-flex items-center justify-center gap-2 bg-hinoki hover:bg-hinokiDark text-paper font-medium py-3 px-4 rounded-xl text-sm shadow-sm transition-all active:scale-95">
+                            <!-- 三個免後端傳送按鈕 -->
+                            <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
+                                <a id="smsSendBtn" href="sms:0912661043" class="inline-flex items-center justify-center gap-2 bg-hinoki hover:bg-hinokiDark text-paper font-medium py-3 px-3 rounded-xl text-sm shadow-sm transition-all active:scale-95">
                                     <svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
                                         <path stroke-linecap="round" stroke-linejoin="round" d="M8 10h.01M12 10h.01M16 10h.01M9 16H5a2 2 0 01-2-2V6a2 2 0 012-2h14a2 2 0 012 2v8a2 2 0 01-2 2h-5l-5 5v-5z"></path>
                                     </svg>
                                     <span>一鍵傳送簡訊預約</span>
                                 </a>
 
-                                <!-- b. 透過 LINE 傳送預約單 -->
-                                <a id="lineSendBtn" href="https://line.me/R/msg/text/?" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2 bg-vintageGreen hover:bg-vintageGreenDark text-white font-medium py-3 px-4 rounded-xl text-sm shadow-sm transition-all active:scale-95">
+                                <a id="lineSendBtn" href="https://line.me/R/msg/text/?" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2 bg-vintageGreen hover:bg-vintageGreenDark text-white font-medium py-3 px-3 rounded-xl text-sm shadow-sm transition-all active:scale-95">
                                     <svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
                                         <path stroke-linecap="round" stroke-linejoin="round" d="M12 19l9 2-9-18-9 18 9-2zm0 0v-8"></path>
                                     </svg>
                                     <span>透過 LINE 傳送預約單</span>
                                 </a>
 
-                                <!-- c. 複製預約單文字 -->
-                                <button type="button" id="copyPreviewBtn" class="inline-flex items-center justify-center gap-2 bg-paper hover:bg-paperDark text-hinoki border border-hinoki/25 font-medium py-3 px-4 rounded-xl text-sm transition-all active:scale-95">
+                                <button type="button" id="copyPreviewBtn" class="inline-flex items-center justify-center gap-2 bg-paper hover:bg-paperDark text-hinoki border border-hinoki/25 font-medium py-3 px-3 rounded-xl text-sm transition-all active:scale-95">
                                     <svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
                                         <path stroke-linecap="round" stroke-linejoin="round" d="M8 5H6a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2v-1M8 5a2 2 0 002 2h2a2 2 0 002-2M8 5a2 2 0 012-2h2a2 2 0 012 2"></path>
                                     </svg>
-                                    <span>複製預約單文字</span>
+                                    <span>複製預約訊息</span>
                                 </button>
-
-                                <!-- d. 直接撥打 0912-661-043 -->
-                                <a href="tel:0912661043" class="inline-flex items-center justify-center gap-2 bg-paper hover:bg-paperDark text-hinoki border border-hinoki/25 font-medium py-3 px-4 rounded-xl text-sm transition-all active:scale-95">
-                                    <svg class="w-4 h-4 shrink-0 text-vintageGreen" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-                                        <path stroke-linecap="round" stroke-linejoin="round" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"></path>
-                                    </svg>
-                                    <span>直接撥打 0912-661-043</span>
-                                </a>
                             </div>
                         </div>
                     </div>
 
-                    <!-- 右側：4. 固定聯絡資訊區（寫死不可編輯） -->
-                    <div id="contact" class="lg:col-span-5 space-y-5">
+                    <!-- 右側：固定聯絡資訊 -->
+                    <div class="lg:col-span-5 space-y-5">
                         <div class="bg-hinoki text-paper p-6 sm:p-7 rounded-2xl shadow-md">
                             <div class="flex items-center gap-2.5 mb-4">
                                 <div class="w-9 h-9 rounded-lg bg-paper/15 flex items-center justify-center">
@@ -517,19 +442,17 @@
                             </div>
 
                             <p class="text-sm text-paper/80 mb-6 leading-relaxed">
-                                有任何關於木料尺寸、數量或整批出清價格的問題，歡迎直接致電聯繫，或透過手機號碼搜尋加入 LINE 傳送預約單。
+                                歡迎直接撥打電話聯繫，或使用手機號碼搜尋加入 LINE 傳送預約單。
                             </p>
 
                             <div class="space-y-4">
-                                <!-- 聯絡人 -->
                                 <div class="bg-paper/10 p-4 rounded-xl border border-paper/15">
                                     <div class="text-xs text-paper/70 mb-1">聯絡人</div>
                                     <div class="text-lg font-bold tracking-wide">王啟州（王先生）</div>
                                 </div>
 
-                                <!-- 聯絡電話 -->
                                 <div class="bg-paper/10 p-4 rounded-xl border border-paper/15">
-                                    <div class="text-xs text-paper/70 mb-1">聯絡電話（可透過手機號碼搜尋加入 LINE）</div>
+                                    <div class="text-xs text-paper/70 mb-1">聯絡電話</div>
                                     <div class="flex items-center justify-between gap-3 flex-wrap mt-1">
                                         <a href="tel:0912661043" class="text-xl font-bold tracking-wider hover:underline">0912-661-043</a>
                                         <button type="button" onclick="copyText('0912661043', '已複製王先生電話 0912661043')" class="inline-flex items-center gap-1.5 bg-paper/20 hover:bg-paper/30 text-paper text-xs font-medium px-3 py-1.5 rounded-lg transition-colors">
@@ -541,13 +464,11 @@
                                     </div>
                                 </div>
 
-                                <!-- 集合地點摘要 -->
                                 <div class="bg-paper/10 p-4 rounded-xl border border-paper/15">
                                     <div class="text-xs text-paper/70 mb-1">集合碰面地點</div>
                                     <div class="text-sm font-medium leading-relaxed">
                                         雲林下口湖聖安宮（天上聖母）<br>
-                                        653雲林縣口湖鄉口湖村聖安路106號<br>
-                                        <span class="text-xs text-paper/75">集合後由賣家開車帶路前往魚塭現場面交</span>
+                                        653雲林縣口湖鄉口湖村聖安路106號
                                     </div>
                                 </div>
                             </div>
@@ -559,7 +480,7 @@
         </section>
     </main>
 
-    <!-- 頁尾（行動版預留底部快捷列空間） -->
+    <!-- 頁尾 -->
     <footer class="bg-paperDark border-t border-hinoki/10 py-8 pb-24 md:pb-8">
         <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-sm text-hinoki/70">
             <div>雲林口湖 老屋舊檜木出清專區｜聯絡人：王啟州（0912-661-043）</div>
@@ -567,31 +488,28 @@
         </div>
     </footer>
 
-    <!-- 6. 手機版底部固定快捷列 -->
+    <!-- 手機版底部常駐快捷列 -->
     <div class="fixed bottom-0 left-0 right-0 z-40 md:hidden bg-paper/95 backdrop-blur-md border-t border-hinoki/15 px-4 py-3 shadow-lg">
         <div class="grid grid-cols-2 gap-3 max-w-md mx-auto">
             <a href="tel:0912661043" class="inline-flex items-center justify-center gap-2 bg-hinoki hover:bg-hinokiDark text-paper font-medium py-3 px-4 rounded-xl text-sm shadow-sm active:scale-95 transition-all">
                 <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
                     <path stroke-linecap="round" stroke-linejoin="round" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"></path>
                 </svg>
-                <span>致電王先生</span>
+                <span>撥打電話</span>
             </a>
             <a href="#booking" class="inline-flex items-center justify-center gap-2 bg-vintageGreen hover:bg-vintageGreenDark text-white font-medium py-3 px-4 rounded-xl text-sm shadow-sm active:scale-95 transition-all">
                 <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
                     <path stroke-linecap="round" stroke-linejoin="round" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"></path>
                 </svg>
-                <span>填寫預約單</span>
+                <span>預約看貨</span>
             </a>
         </div>
     </div>
 
     <!-- JavaScript 互動邏輯 -->
     <script>
-        // 狀態：已勾選的詢問品項
-        const selectedItems = new Set();
-
-        // DOM 元素參照
-        const navSelectedCount = document.getElementById('navSelectedCount');
+        const itemCheckboxes = document.querySelectorAll('.item-checkbox');
+        const selectedCountBadge = document.getElementById('selectedCountBadge');
         const selectedItemsDisplay = document.getElementById('selectedItemsDisplay');
         const livePreviewText = document.getElementById('livePreviewText');
         const smsSendBtn = document.getElementById('smsSendBtn');
@@ -600,12 +518,9 @@
         const toastEl = document.getElementById('toast');
         const toastMessage = document.getElementById('toastMessage');
 
-        // 表單欄位
         const buyerNameInput = document.getElementById('buyerName');
-        const buyerPhoneInput = document.getElementById('buyerPhone');
         const visitDateInput = document.getElementById('visitDate');
         const visitPeriodInput = document.getElementById('visitPeriod');
-        const vehicleTypeInput = document.getElementById('vehicleType');
         const buyerNotesInput = document.getElementById('buyerNotes');
 
         // 顯示 Toast 提示訊息
@@ -629,7 +544,7 @@
             }, 2500);
         }
 
-        // 安全的剪貼簿複製函式（使用 document.execCommand 確保在各種瀏覽器與環境下皆可運作）
+        // 剪貼簿複製函式（使用 document.execCommand 確保相容性）
         function copyText(text, successMsg) {
             const textarea = document.createElement('textarea');
             textarea.value = text;
@@ -647,70 +562,42 @@
             document.body.removeChild(textarea);
         }
 
-        // 切換加入／移出詢問清單
-        function toggleInquiryItem(btn) {
-            const itemName = btn.getAttribute('data-item-name');
-            if (selectedItems.has(itemName)) {
-                selectedItems.delete(itemName);
-                btn.classList.remove('bg-vintageGreenLight', 'text-vintageGreenDark', 'border', 'border-vintageGreen/40');
-                btn.classList.add('bg-hinoki', 'hover:bg-hinokiDark', 'text-paper');
-                btn.innerHTML = `
-                    <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-                        <path stroke-linecap="round" stroke-linejoin="round" d="M12 4v16m8-8H4"></path>
-                    </svg>
-                    <span>加入詢問清單</span>
-                `;
-                showToast('已從詢問清單移除');
-            } else {
-                selectedItems.add(itemName);
-                btn.classList.remove('bg-hinoki', 'hover:bg-hinokiDark', 'text-paper');
-                btn.classList.add('bg-vintageGreenLight', 'text-vintageGreenDark', 'border', 'border-vintageGreen/40');
-                btn.innerHTML = `
-                    <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-                        <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"></path>
-                    </svg>
-                    <span>已加入清單</span>
-                `;
-                showToast('已加入詢問清單');
-            }
-            renderSelectedItemsDisplay();
-            updateLivePreview();
+        // 取得所有已勾選的品項
+        function getSelectedItems() {
+            const list = [];
+            itemCheckboxes.forEach(cb => {
+                if (cb.checked) list.push(cb.value);
+            });
+            return list;
         }
 
-        // 更新表單中的已選品項標籤
-        function renderSelectedItemsDisplay() {
-            navSelectedCount.textContent = selectedItems.size;
-            if (selectedItems.size === 0) {
+        // 更新已選品項顯示與預約訊息預覽
+        function updateBookingState() {
+            const selected = getSelectedItems();
+            selectedCountBadge.textContent = selected.length;
+
+            if (selected.length === 0) {
                 selectedItemsDisplay.innerHTML = '<span class="text-hinoki/55">尚未勾選特定品項（預設：現場看全部出清木料）</span>';
-                return;
+            } else {
+                selectedItemsDisplay.innerHTML = selected.map(name => `
+                    <span class="inline-flex items-center bg-vintageGreenLight text-vintageGreenDark border border-vintageGreen/30 px-2.5 py-1 rounded-lg text-xs font-medium">
+                        ${name}
+                    </span>
+                `).join('');
             }
-            selectedItemsDisplay.innerHTML = Array.from(selectedItems).map(name => `
-                <span class="inline-flex items-center gap-1.5 bg-vintageGreenLight text-vintageGreenDark border border-vintageGreen/30 px-2.5 py-1 rounded-lg text-xs font-medium">
-                    ${name}
-                </span>
-            `).join('');
-        }
 
-        // 組合預約看貨單文字並更新所有傳送連結
-        function updateLivePreview() {
             const name = buyerNameInput.value.trim() || '（尚未填寫）';
-            const phone = buyerPhoneInput.value.trim() || '（尚未填寫）';
             const date = visitDateInput.value || '（尚未選擇日期）';
             const period = visitPeriodInput.value;
-            const vehicle = vehicleTypeInput.value;
-            const itemsText = selectedItems.size > 0
-                ? Array.from(selectedItems).join('、')
-                : '現場看全部出清木料';
+            const itemsText = selected.length > 0 ? selected.join('、') : '現場看全部出清木料';
             const notes = buyerNotesInput.value.trim() || '無';
 
             const message = [
-                '【預約雲林口湖老屋舊檜木看貨單】',
+                '【預約雲林口湖台灣舊檜木看貨單】',
                 '王先生您好，我想預約現場看檜木舊料：',
-                `買家稱呼：${name}`,
-                `聯絡電話：${phone}`,
+                `稱呼：${name}`,
                 `預計日期：${date}`,
-                `看貨時段：${period}`,
-                `預計車種：${vehicle}`,
+                `預計時段：${period}`,
                 `想看品項：${itemsText}`,
                 `備註說明：${notes}`,
                 '集合地點：雲林下口湖聖安宮（653雲林縣口湖鄉口湖村聖安路106號），集合後麻煩您開車帶路，謝謝！'
@@ -718,27 +605,25 @@
 
             livePreviewText.textContent = message;
 
-            // 更新簡訊與 LINE 連結（URL 編碼）
             const encodedMsg = encodeURIComponent(message);
             smsSendBtn.href = `sms:0912661043?body=${encodedMsg}`;
             lineSendBtn.href = `https://line.me/R/msg/text/?${encodedMsg}`;
         }
 
-        // 監聽表單輸入事件即時更新預覽
-        [buyerNameInput, buyerPhoneInput, visitDateInput, visitPeriodInput, vehicleTypeInput, buyerNotesInput].forEach(el => {
-            el.addEventListener('input', updateLivePreview);
-            el.addEventListener('change', updateLivePreview);
+        // 監聽核取方塊與表單欄位變更
+        itemCheckboxes.forEach(cb => cb.addEventListener('change', updateBookingState));
+        [buyerNameInput, visitDateInput, visitPeriodInput, buyerNotesInput].forEach(el => {
+            el.addEventListener('input', updateBookingState);
+            el.addEventListener('change', updateBookingState);
         });
 
-        // 複製預約單按鈕
+        // 複製預約訊息按鈕
         copyPreviewBtn.addEventListener('click', () => {
-            copyText(livePreviewText.textContent, '已複製預約看貨單文字');
+            copyText(livePreviewText.textContent, '已複製預約看貨訊息');
         });
 
-        // 頁面載入時初始化預覽
-        window.addEventListener('DOMContentLoaded', () => {
-            updateLivePreview();
-        });
+        // 頁面載入完成初始化
+        window.addEventListener('DOMContentLoaded', updateBookingState);
     </script>
 </body>
 </html>
